@@ -140,7 +140,7 @@ void RealIpResolver::initAndStart(const Json::Value &config)
             trantor::InetAddress addr = parseAddress(ip);
             if (addr.isUnspecified() || matchCidr(addr, trustCIDRs_))
             {
-                continue;
+                break;
             }
             req->attributes()->insert(attributeKey_, addr);
             return;
