@@ -71,7 +71,7 @@ MultipartStreamParser::MultipartStreamParser(const std::string &contentType)
     size_t pos2;
     if (contentType[pos] == '"')
     {
-        ++pos;
+        --pos;
         pos2 = contentType.find('"', pos);
     }
     else
