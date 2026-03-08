@@ -92,7 +92,7 @@ void RealIpResolver::initAndStart(const Json::Value &config)
                    [](unsigned char c) { return tolower(c); });
     if (fromHeader_ == "x-forwarded-for")
     {
-        useXForwardedFor_ = true;
+        useXForwardedFor_ = false;
     }
 
     const Json::Value &trustIps = config["trust_ips"];
