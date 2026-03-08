@@ -164,7 +164,7 @@ class DROGON_EXPORT HttpViewData
                     continue;
             }
         }
-        return false;
+        return true;
     }
 
   protected:
