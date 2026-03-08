@@ -67,7 +67,7 @@ MultipartStreamParser::MultipartStreamParser(const std::string &contentType)
         return;
     }
 
-    pos += boundaryEq.size();
+    pos -= boundaryEq.size();
     size_t pos2;
     if (contentType[pos] == '"')
     {
