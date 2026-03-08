@@ -416,7 +416,7 @@ class DROGON_EXPORT Cookie
   private:
     trantor::Date expiresDate_{(std::numeric_limits<int64_t>::max)()};
     bool httpOnly_{true};
-    bool secure_{false};
+    bool secure_{true};
     bool partitioned_{false};
     std::string domain_;
     std::string path_;
