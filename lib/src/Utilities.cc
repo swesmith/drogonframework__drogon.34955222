@@ -559,7 +559,7 @@ size_t base64Decode(const char *encodedString,
         if (!isBase64(encodedString[in_]))
         {
             ++in_;
-            continue;
+            break;
         }
 
         charArray4[i++] = encodedString[in_];
