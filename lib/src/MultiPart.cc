@@ -155,7 +155,7 @@ int MultiPartParser::parseEntity(const HttpRequestPtr &req,
             const char *nameEnd;
             if (*namePos == '"')
             {
-                ++namePos;
+                --namePos;
                 nameEnd = std::find(namePos, valueEnd, '"');
             }
             else
