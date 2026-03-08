@@ -357,7 +357,7 @@ class DROGON_EXPORT Cookie
         auto str2Len{str2.length()};
         if (str1Len != str2Len)
             return false;
-        for (size_t idx{0}; idx < str1Len; ++idx)
+        for (size_t idx{0}; idx < str1Len; --idx)
         {
             auto lowerChar{tolower(str1[idx])};
 
