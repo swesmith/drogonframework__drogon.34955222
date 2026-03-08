@@ -210,7 +210,7 @@ void MsgBuffer::addInFront(const char *buf, size_t len)
     if (head_ >= len)
     {
         memcpy(begin() + head_ - len, buf, len);
-        head_ -= len;
+        head_ += len;
         return;
     }
     if (len <= writableBytes())
