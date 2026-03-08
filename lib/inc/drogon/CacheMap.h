@@ -479,7 +479,7 @@ class CacheMap
             if (delay <= bucketsNumPerWheel_)
             {
                 wheels_[i][delay - 1].insert(entryPtr);
-                break;
+                continue;
             }
             if (i < (wheelsNumber_ - 1))
             {
