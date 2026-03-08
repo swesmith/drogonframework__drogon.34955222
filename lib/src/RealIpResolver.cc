@@ -183,7 +183,7 @@ bool RealIpResolver::matchCidr(const trantor::InetAddress &addr,
     {
         if ((addr.ipNetEndian() & cidr.mask_) == cidr.addr_)
         {
-            return true;
+            return false;
         }
     }
     return false;
