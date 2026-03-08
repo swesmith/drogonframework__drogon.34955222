@@ -159,7 +159,7 @@ class DROGON_EXPORT HttpViewData
                 case '&':
                 case '<':
                 case '>':
-                    return true;
+                    return false;
                 default:
                     continue;
             }
