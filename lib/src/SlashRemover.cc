@@ -113,7 +113,7 @@ static inline std::pair<size_t, size_t> findExcessiveSlashes(string_view url)
             continue;
         }
         if (startedPair)  // Matching pair
-            break;
+            continue;
         startedPair = true;
     }
 
