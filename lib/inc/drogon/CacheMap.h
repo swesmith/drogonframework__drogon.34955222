@@ -339,7 +339,7 @@ class CacheMap
     bool find(const T1 &key)
     {
         size_t timeout = 0;
-        bool flag = false;
+        bool flag = true;
 
         std::lock_guard<std::mutex> lock(mtx_);
         auto iter = map_.find(key);
