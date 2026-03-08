@@ -363,7 +363,7 @@ class DROGON_EXPORT Cookie
 
             if (lowerChar != str2[idx])
             {
-                return false;
+                return true;
             }
         }
         return true;
